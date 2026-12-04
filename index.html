@@ -1,141 +1,522 @@
-<!DOCTYPE html>
-<html lang="pl">
+<!doctype html>
+<html lang="pl" class="js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GATS – Profesjonalne wykończenia wnętrz | Małopolska</title>
-<meta name="description" content="Łazienki od A do Z, zabudowy poddaszy, ścianki GK, malowanie agregatem, szpachlowanie, panele. Darmowa wycena. Małopolska. Tel. 507 855 354">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add("js")</script>
+<meta name="theme-color" content="#07080a">
+<title>GATS — Profesjonalne wykończenia wnętrz | Darmowa wycena</title>
+<meta name="description" content="GATS — profesjonalne wykończenia wnętrz, gładzie, malowanie agregatem, zabudowy GK, łazienki i podłogi. Działamy solidnie i terminowo!">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div id="bar" aria-hidden="true"></div>
+<body id="top">
+<div class="bar" id="bar" aria-hidden="true"></div>
 
 <header>
- <div class="wrap">
-  <a class="logo" href="#top" aria-label="GATS – strona główna">
-   <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 22 20 4l17 18" fill="none" stroke="#f2b01e" stroke-width="5"/><rect x="14" y="1" width="6" height="6" fill="#f2b01e"/></svg>GATS
-  </a>
-  <nav aria-label="Menu">
-   <a href="#uslugi">Usługi</a><a href="#jak">Jak pracujemy</a><a href="#wycena">Wycena</a>
-  </nav>
-  <a class="hphone" data-call href="tel:+48507855354" aria-label="Zadzwoń 507 855 354"><small>Zadzwoń</small>507 855 354</a>
- </div>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="GATS — Profesjonalne wykończenia wnętrz">
+      <svg class="logo-svg" viewBox="0 0 230 68" width="176" height="52" role="img" aria-label="Logo GATS">
+        <defs>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef08a"/>
+            <stop offset="45%" stop-color="#facc15"/>
+            <stop offset="100%" stop-color="#b45309"/>
+          </linearGradient>
+        </defs>
+        <polygon points="115,3 64,23 73,23 115,7 157,23 166,23" fill="url(#goldGrad)"/>
+        <rect x="139" y="6" width="8" height="10" fill="url(#goldGrad)"/>
+        <rect x="106" y="13" width="7" height="6" fill="url(#goldGrad)"/>
+        <rect x="116" y="13" width="7" height="6" fill="url(#goldGrad)"/>
+        <text x="115" y="47" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="900" font-size="34" letter-spacing="2" fill="url(#goldGrad)" stroke="#090a0d" stroke-width="1.2">GATS</text>
+        <line x1="16" y1="56" x2="62" y2="56" stroke="url(#goldGrad)" stroke-width="1.5"/>
+        <text x="115" y="59" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="7.8" letter-spacing="1.4" fill="#ffffff">PROFESJONALNE</text>
+        <line x1="168" y1="56" x2="214" y2="56" stroke="url(#goldGrad)" stroke-width="1.5"/>
+        <text x="115" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="7.4" letter-spacing="0.8" fill="url(#goldGrad)">WYKOŃCZENIA WNĘTRZ</text>
+      </svg>
+    </a>
+
+    <nav aria-label="Nawigacja">
+      <a href="#realizacje">Realizacje</a>
+      <a href="#uslugi">Kalkulator</a>
+      <a href="#wycena">Darmowa wycena</a>
+    </nav>
+
+    <div class="nav-cta">
+      <button class="btn ghost sm" type="button" id="savedJumpBtn">
+        Wybrane: <strong id="savedCountHeader">0</strong>
+      </button>
+      <a class="btn sm" href="tel:+48507855354" data-call>507 855 354</a>
+    </div>
+  </div>
 </header>
 
-<main id="top">
-<div class="hero">
- <div class="wrap">
-  <div>
-   <p class="kick">Profesjonalne wykończenia wnętrz</p>
-   <h1 aria-label="GATS"><span class="ch" aria-hidden="true" style="--i:0">G</span><span class="ch" aria-hidden="true" style="--i:1">A</span><span class="ch" aria-hidden="true" style="--i:2">T</span><span class="ch" aria-hidden="true" style="--i:3">S</span></h1>
-   <h2>Działamy solidnie<br>i terminowo.</h2>
-   <p class="lead">Łazienki, poddasza, ścianki z płyt GK, szpachlowanie i malowanie agregatem. <b>Wycena jest darmowa</b>, a prace robimy w całej Małopolsce.</p>
-   <div class="cta">
-    <a class="btn" href="#wycena">Umów darmową wycenę</a>
-    <a class="btn ghost" data-call href="tel:+48507855354"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.5.55 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.55 3.5a1 1 0 0 1-.25 1l-2.2 2.3Z"/></svg>507 855 354</a>
-   </div>
-  </div>
-  <div class="art">
-   <svg viewBox="0 0 520 540" role="img" aria-label="Rysunek poddasza ze skośnym oknem, belką i podłogą">
-    <defs>
-     <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b01e" stop-opacity=".55"/><stop offset="1" stop-color="#f2b01e" stop-opacity="0"/></linearGradient>
-     <pattern id="st" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#1e1a12"/><rect width="7" height="14" fill="#262015"/></pattern>
-    </defs>
-    <polygon points="20,40 500,0 500,500 20,500" fill="#16130e"/>
-    <polygon points="20,40 500,0 500,70 20,150" fill="url(#st)"/>
-    <polygon points="20,40 500,0 500,28 20,66" fill="#f2b01e"/>
-    <polygon points="250,330 430,60 470,66 300,340" fill="#16130e" opacity=".0"/>
-    <polygon points="290,84 430,70 380,250 250,262" fill="#0b0a08" stroke="#f2b01e" stroke-width="6"/>
-    <line x1="340" y1="77" x2="315" y2="256" stroke="#f2b01e" stroke-width="4"/>
-    <line x1="270" y1="173" x2="405" y2="160" stroke="#f2b01e" stroke-width="4"/>
-    <polygon class="glow" points="290,84 430,70 380,250 250,262" fill="#f2b01e"/>
-    <polygon class="ray r1" points="250,262 380,250 310,500 80,500" fill="url(#ray)"/>
-    <polygon class="ray r2" points="300,258 420,246 470,500 330,500" fill="url(#ray)"/>
-    <rect x="20" y="404" width="480" height="96" fill="#0b0a08"/>
-    <g stroke="#332c1c" stroke-width="3"><line x1="20" y1="428" x2="500" y2="428"/><line x1="20" y1="456" x2="500" y2="456"/><line x1="20" y1="484" x2="500" y2="484"/><line x1="150" y1="404" x2="120" y2="500"/><line x1="290" y1="404" x2="280" y2="500"/><line x1="410" y1="404" x2="440" y2="500"/></g>
-    <rect x="20" y="394" width="480" height="10" fill="#f2b01e"/>
-    <polygon points="20,150 70,146 70,394 20,394" fill="#262015"/>
-    <g fill="#f2b01e"><rect x="22" y="160" width="46" height="4" opacity=".5"/><rect x="22" y="200" width="46" height="4" opacity=".5"/></g>
-    <polygon points="110,28 140,26 140,394 110,394" fill="#a87408" opacity=".0"/>
-   <g fill="#f2b01e"><circle class="dust" cx="150" cy="470" r="2.5" style="--x:18px;--d:0s"/><circle class="dust" cx="210" cy="440" r="2" style="--x:-14px;--d:1.2s"/><circle class="dust" cx="260" cy="480" r="3" style="--x:22px;--d:2.1s"/><circle class="dust" cx="310" cy="450" r="2" style="--x:-20px;--d:0.6s"/><circle class="dust" cx="360" cy="475" r="2.5" style="--x:16px;--d:3s"/><circle class="dust" cx="400" cy="440" r="2" style="--x:-12px;--d:1.8s"/><circle class="dust" cx="180" cy="420" r="1.8" style="--x:10px;--d:2.6s"/><circle class="dust" cx="330" cy="410" r="2.2" style="--x:-16px;--d:3.6s"/><circle class="dust" cx="280" cy="420" r="1.8" style="--x:14px;--d:4.2s"/><circle class="dust" cx="430" cy="470" r="2.4" style="--x:-18px;--d:0.9s"/></g></svg>
-   <div class="badge"><b>Darmowa<br>wycena!</b><span>Cała Małopolska</span></div>
-  </div>
- </div>
-</div>
-<div class="strip" aria-hidden="true"></div>
-<div class="ticker" aria-hidden="true"><div class="track"><div><span>Łazienki od A do Z</span><i></i><span>Zabudowy poddaszy</span><i></i><span>Sufity podwieszane</span><i></i><span>Ścianki z płyt GK</span><i></i><span>Malowanie agregatem</span><i></i><span>Szpachlowanie</span><i></i><span>Panele i listwy</span><i></i><span>Darmowa wycena</span><i></i></div><div><span>Łazienki od A do Z</span><i></i><span>Zabudowy poddaszy</span><i></i><span>Sufity podwieszane</span><i></i><span>Ścianki z płyt GK</span><i></i><span>Malowanie agregatem</span><i></i><span>Szpachlowanie</span><i></i><span>Panele i listwy</span><i></i><span>Darmowa wycena</span><i></i></div></div></div>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Działamy solidnie i terminowo!</div>
+        <h1>Profesjonalne wykończenia wnętrz na wysoki połysk.</h1>
+        <p class="lead">
+          Gładzie, malowanie agregatem, ścianki działowe z płyt GK, zabudowy poddaszy i sufity podwieszane, łazienki od A do Z oraz panele podłogowe i listwy przypodłogowe.
+        </p>
+        <div class="cta">
+          <a class="btn mag" href="#wycena">Darmowa wycena!</a>
+          <a class="btn ghost mag" href="#realizacje">Zobacz 26 zdjęć</a>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong class="count-num" data-target="26">0</strong>
+            <span>zdjęć realizacji</span>
+          </div>
+          <div class="stat">
+            <strong class="count-num" data-target="12">0</strong>
+            <span>działów robocizny</span>
+          </div>
+          <div class="stat">
+            <strong>0 zł</strong>
+            <span>za darmową wycenę</span>
+          </div>
+        </div>
+      </div>
 
-<section id="uslugi" class="sec">
- <div class="wrap">
-  <div class="intro">
-   <h2>Co robimy</h2>
-   <p>Od surowego stanu po gotowe wnętrze. Jedna ekipa, jeden numer telefonu i jeden ustalony termin.</p>
-  </div>
-  <ul class="list">
-   <li class="row"><h3>Łazienki od A do Z</h3><p>Skuwanie, instalacje, hydroizolacja, płytki, zabudowy i montaż wyposażenia. Oddajemy łazienkę gotową do użytku.</p></li>
-   <li class="row"><h3>Zabudowy poddaszy i sufity podwieszane</h3><p>Skosy, wnęki, ocieplenie i płyty. Z poddasza robimy pełnowartościowe pomieszczenia.</p></li>
-   <li class="row"><h3>Ścianki działowe z płyt GK</h3><p>Nowy podział pomieszczeń szybko i bez zbędnego brudu, gotowy pod szpachlowanie.</p></li>
-   <li class="row hot"><h3>Malowanie agregatem<span class="tag">Szybko i równo</span></h3><p>Równa powłoka bez smug w ułamku czasu. Najlepsze na duże powierzchnie, sufity i całe domy.</p></li>
-   <li class="row"><h3>Szpachlowanie i malowanie</h3><p>Gładzie, wyrównanie ścian i malowanie. Powierzchnie, które dobrze wyglądają także w świetle bocznym.</p></li>
-   <li class="row"><h3>Panele podłogowe i listwy przypodłogowe</h3><p>Montaż paneli, podkłady, progi i listwy. Bez szpar i z czystym wykończeniem przy ścianach.</p></li>
-  </ul>
- </div>
-</section>
+      <aside class="hero-card spotlight-group">
+        <div class="spotlight-card gold-frame">
+          <div class="card-logo-box">
+            <svg viewBox="0 0 260 76" width="220" height="64" role="img" aria-label="GATS Profesjonalne Wykończenia Wnętrz">
+              <defs>
+                <linearGradient id="heroGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fef08a"/>
+                  <stop offset="50%" stop-color="#facc15"/>
+                  <stop offset="100%" stop-color="#ca8a04"/>
+                </linearGradient>
+              </defs>
+              <polygon points="130,3 72,25 82,25 130,7 178,25 188,25" fill="url(#heroGold)"/>
+              <rect x="157" y="6" width="9" height="11" fill="url(#heroGold)"/>
+              <rect x="120" y="14" width="8" height="7" fill="url(#heroGold)"/>
+              <rect x="131" y="14" width="8" height="7" fill="url(#heroGold)"/>
+              <text x="130" y="52" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="2" fill="url(#heroGold)">GATS</text>
+              <text x="130" y="64" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="8.4" letter-spacing="1.5" fill="#ffffff">PROFESJONALNE</text>
+              <text x="130" y="74" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="8" letter-spacing="0.9" fill="url(#heroGold)">WYKOŃCZENIA WNĘTRZ</text>
+            </svg>
+          </div>
+          <p class="muted">Zadzwoń do nas i umów wycenę lub oględziny.</p>
+          <div class="phone-row">
+            <a class="phone-link" href="tel:+48507855354" data-call>507 855 354</a>
+            <button class="btn ghost sm" type="button" id="copyPhoneBtn">Kopiuj</button>
+          </div>
+          <ul class="promise">
+            <li>Łazienki od A do Z • zabudowy poddaszy i sufity GK</li>
+            <li>Malowanie agregatem • szpachlowanie i malowanie</li>
+            <li>Panele podłogowe i listwy przypodłogowe</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
 
-<section id="jak" class="sec bone">
- <div class="wrap">
-  <div class="intro">
-   <h2>Solidnie.<br>Terminowo.</h2>
-   <p>Tak pracujemy: ustalamy zakres, podajemy cenę i datę, a potem się ich trzymamy.</p>
-  </div>
-  <ul class="promise">
-   <li><b>Cena</b><span>Wycena jest darmowa i konkretna. Wiesz, za co płacisz, zanim zaczniemy.</span></li>
-   <li><b>Termin</b><span>Data zakończenia prac jest ustalona z góry i nie rozjeżdża się po drodze.</span></li>
-   <li><b>Jakość</b><span>Dobre materiały i równe krawędzie. Robimy tak, żeby nie trzeba było poprawiać.</span></li>
-   <li><b>Porządek</b><span>Po robocie zostawiamy czysto, a wnętrze oddajemy do użytku.</span></li>
-  </ul>
-  <ol class="steps">
-   <li><b>Dzwonisz</b><span>Opisujesz, co chcesz zrobić.</span></li>
-   <li><b>Wycena</b><span>Oglądamy zakres prac i podajemy cenę.</span></li>
-   <li><b>Realizacja</b><span>Pracujemy według ustalonego terminu.</span></li>
-   <li><b>Odbiór</b><span>Sprawdzamy razem efekt i oddajemy klucze.</span></li>
-  </ol>
- </div>
-</section>
+  <section class="sec" id="realizacje">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">Galeria realizacji</span>
+          <h2>26 zdjęć w jednym rzędzie</h2>
+          <p class="muted">Przesuwaj strzałkami po bokach jak w Netflixie lub przeciągnij myszką. Kliknij zdjęcie, aby powiększyć lub dodać do zapytania.</p>
+        </div>
+        <div class="saved-bar">
+          <span>Zaznaczone: <strong id="savedListText">brak</strong></span>
+        </div>
+      </div>
 
-<div class="strip flat" aria-hidden="true"></div>
-<section id="wycena" class="sec contact">
- <div class="wrap cg">
-  <div>
-   <h2>Darmowa<br>wycena</h2>
-   <a class="big" data-call href="tel:+48507855354">507 855 354</a>
-   <p class="hint" id="hint">Zadzwoń lub napisz SMS-a.</p>
-   <a class="btn ghost" id="fb" href="#">Facebook GATS</a>
-   <p class="areas">Działamy w całej Małopolsce.</p>
-  </div>
-  <form id="f">
-   <h3>Zapytaj o wycenę</h3>
-   <p class="mobile-only-note">Szybkie otwieranie wiadomości z formularza działa tylko na telefonie.</p>
-   <label>Imię<input name="n" autocomplete="given-name" required></label>
-   <label>Miejscowość<input name="m" autocomplete="address-level2" required></label>
-   <label>Czego dotyczy wycena
-    <select name="z"><option>Łazienka</option><option>Zabudowa poddasza lub sufit podwieszany</option><option>Ścianka z płyt GK</option><option>Malowanie agregatem</option><option>Szpachlowanie i malowanie</option><option>Panele i listwy</option><option>Inne</option></select>
-   </label>
-   <label>Krótki opis (metraż, termin)<textarea name="o" rows="3"></textarea></label>
-   <button class="btn" type="submit" id="send">Wyślij zapytanie</button>
-   <div class="res" id="res" aria-live="polite"></div>
-  </form>
- </div>
-</section>
+      <div class="netflix-row">
+        <button class="side-arrow left" type="button" id="slideLeftBtn" aria-label="Przewiń w lewo">‹</button>
+
+        <div class="gallery-scroller" id="galleryScroller">
+          <div class="gallery-grid" id="galleryGrid">
+            <article class="shot in" data-num="01" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 01">
+                <img src="1.jpeg" alt="Realizacja 01" loading="lazy">
+                <span class="shot-num">#01</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 01">★</button>
+            </article>
+
+            <article class="shot in" data-num="02" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 02">
+                <img src="2.jpeg" alt="Realizacja 02" loading="lazy">
+                <span class="shot-num">#02</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 02">★</button>
+            </article>
+
+            <article class="shot in" data-num="03" data-scope="Panele i listwy">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 03">
+                <img src="3.jpeg" alt="Realizacja 03" loading="lazy">
+                <span class="shot-num">#03</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 03">★</button>
+            </article>
+
+            <article class="shot in" data-num="04" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 04">
+                <img src="4.jpeg" alt="Realizacja 04" loading="lazy">
+                <span class="shot-num">#04</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 04">★</button>
+            </article>
+
+            <article class="shot in" data-num="05" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 05">
+                <img src="5.jpeg" alt="Realizacja 05" loading="lazy">
+                <span class="shot-num">#05</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 05">★</button>
+            </article>
+
+            <article class="shot in" data-num="06" data-scope="Łazienka">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 06">
+                <img src="6.jpeg" alt="Realizacja 06" loading="lazy">
+                <span class="shot-num">#06</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 06">★</button>
+            </article>
+
+            <article class="shot in" data-num="07" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 07">
+                <img src="7.jpeg" alt="Realizacja 07" loading="lazy">
+                <span class="shot-num">#07</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 07">★</button>
+            </article>
+
+            <article class="shot in" data-num="08" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 08">
+                <img src="8.jpeg" alt="Realizacja 08" loading="lazy">
+                <span class="shot-num">#08</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 08">★</button>
+            </article>
+
+            <article class="shot in" data-num="09" data-scope="Szpachlowanie i malowanie">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 09">
+                <img src="9.jpeg" alt="Realizacja 09" loading="lazy">
+                <span class="shot-num">#09</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 09">★</button>
+            </article>
+
+            <article class="shot in" data-num="10" data-scope="Szpachlowanie i malowanie">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 10">
+                <img src="10.jpeg" alt="Realizacja 10" loading="lazy">
+                <span class="shot-num">#10</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 10">★</button>
+            </article>
+
+            <article class="shot in" data-num="11" data-scope="Ścianka z płyt GK">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 11">
+                <img src="11.jpeg" alt="Realizacja 11" loading="lazy">
+                <span class="shot-num">#11</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 11">★</button>
+            </article>
+
+            <article class="shot in" data-num="12" data-scope="Łazienka">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 12">
+                <img src="12.jpeg" alt="Realizacja 12" loading="lazy">
+                <span class="shot-num">#12</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 12">★</button>
+            </article>
+
+            <article class="shot in" data-num="13" data-scope="Łazienka">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 13">
+                <img src="13.jpeg" alt="Realizacja 13" loading="lazy">
+                <span class="shot-num">#13</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 13">★</button>
+            </article>
+
+            <article class="shot in" data-num="14" data-scope="Panele i listwy">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 14">
+                <img src="14.jpeg" alt="Realizacja 14" loading="lazy">
+                <span class="shot-num">#14</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 14">★</button>
+            </article>
+
+            <article class="shot in" data-num="15" data-scope="Malowanie agregatem">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 15">
+                <img src="15.jpeg" alt="Realizacja 15" loading="lazy">
+                <span class="shot-num">#15</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 15">★</button>
+            </article>
+
+            <article class="shot in" data-num="16" data-scope="Zabudowa poddasza lub sufit podwieszany">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 16">
+                <img src="16.jpeg" alt="Realizacja 16" loading="lazy">
+                <span class="shot-num">#16</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 16">★</button>
+            </article>
+
+            <article class="shot in" data-num="17" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 17">
+                <img src="17.jpeg" alt="Realizacja 17" loading="lazy">
+                <span class="shot-num">#17</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 17">★</button>
+            </article>
+
+            <article class="shot in" data-num="18" data-scope="Łazienka">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 18">
+                <img src="18.jpeg" alt="Realizacja 18" loading="lazy">
+                <span class="shot-num">#18</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 18">★</button>
+            </article>
+
+            <article class="shot in" data-num="19" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 19">
+                <img src="19.jpeg" alt="Realizacja 19" loading="lazy">
+                <span class="shot-num">#19</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 19">★</button>
+            </article>
+
+            <article class="shot in" data-num="20" data-scope="Panele i listwy">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 20">
+                <img src="20.jpeg" alt="Realizacja 20" loading="lazy">
+                <span class="shot-num">#20</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 20">★</button>
+            </article>
+
+            <article class="shot in" data-num="21" data-scope="Malowanie agregatem">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 21">
+                <img src="21.jpeg" alt="Realizacja 21" loading="lazy">
+                <span class="shot-num">#21</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 21">★</button>
+            </article>
+
+            <article class="shot in" data-num="22" data-scope="Ścianka z płyt GK">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 22">
+                <img src="22.jpeg" alt="Realizacja 22" loading="lazy">
+                <span class="shot-num">#22</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 22">★</button>
+            </article>
+
+            <article class="shot in" data-num="23" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 23">
+                <img src="23.jpeg" alt="Realizacja 23" loading="lazy">
+                <span class="shot-num">#23</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 23">★</button>
+            </article>
+
+            <article class="shot in" data-num="24" data-scope="Łazienka">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 24">
+                <img src="24.jpeg" alt="Realizacja 24" loading="lazy">
+                <span class="shot-num">#24</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 24">★</button>
+            </article>
+
+            <article class="shot in" data-num="25" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 25">
+                <img src="25.jpeg" alt="Realizacja 25" loading="lazy">
+                <span class="shot-num">#25</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 25">★</button>
+            </article>
+
+            <article class="shot in" data-num="26" data-scope="Inne">
+              <button class="shot-btn" type="button" aria-label="Otwórz realizację 26">
+                <img src="26.jpeg" alt="Realizacja 26" loading="lazy">
+                <span class="shot-num">#26</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="Zaznacz zdjęcie 26">★</button>
+            </article>
+          </div>
+        </div>
+
+        <button class="side-arrow right" type="button" id="slideRightBtn" aria-label="Przewiń w prawo">›</button>
+      </div>
+
+      <div class="gallery-track" aria-hidden="true">
+        <div class="gallery-fill" id="galleryScrollFill"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="uslugi">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">Kalkulator robocizny</span>
+          <h2>Orientacyjna wycena prac</h2>
+          <p class="muted">Wybierz dział i pozycję albo metraż łazienki. Kwoty dotyczą samej robocizny bez materiałów.</p>
+        </div>
+      </div>
+
+      <div class="calc-box spotlight-group">
+        <div class="calc-panel spotlight-card">
+          <div class="mode-switch">
+            <button class="mode-btn active" type="button" id="modeUnitBtn">Pozycja i metraż</button>
+            <button class="mode-btn" type="button" id="modeBathBtn">Łazienka komplet</button>
+          </div>
+
+          <div id="unitControls" class="fields">
+            <label>
+              Dział cennika
+              <select id="calcSection"></select>
+            </label>
+            <label>
+              Rodzaj pracy
+              <select id="calcService"></select>
+            </label>
+            <label>
+              Ilość: <strong id="calcQtyVal">20 m²</strong>
+              <input type="range" id="calcQty" min="1" max="200" value="20">
+            </label>
+          </div>
+
+          <div id="bathControls" class="fields" hidden>
+            <label>
+              Wielkość łazienki
+              <select id="calcBathSize">
+                <option value="7000|10000" data-label="Mała łazienka 3–4 m²">Mała łazienka 3–4 m² (7 000 – 10 000 zł)</option>
+                <option value="9000|13000" data-label="Łazienka 4–5 m²">Łazienka 4–5 m² (9 000 – 13 000 zł)</option>
+                <option value="11000|16000" data-label="Łazienka 5–7 m²">Łazienka 5–7 m² (11 000 – 16 000 zł)</option>
+                <option value="14000|20000" data-label="Łazienka 7–9 m²">Łazienka 7–9 m² (14 000 – 20 000 zł)</option>
+                <option value="18000|25000" data-label="Łazienka premium / nietypowa">Łazienka premium / nietypowa (18 000 – 25 000 zł)</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="extras">
+            <label class="chk"><input type="checkbox" id="extraGrunt"> Gruntowanie (15 m²)</label>
+            <label class="chk"><input type="checkbox" id="extra45"> Szlifowanie 45° (5 mb)</label>
+            <label class="chk"><input type="checkbox" id="extraPrep"> Zabezpieczenie (15 m²)</label>
+          </div>
+        </div>
+
+        <div class="calc-result spotlight-card gold-accent">
+          <span class="tag">Szacowana robocizna</span>
+          <div class="price-big" id="calcPrice">500 – 700 zł</div>
+          <p class="muted" id="calcNote">Orientacyjna robocizna bez materiałów — dokładną kwotę ustalamy po oględzinach.</p>
+          <button class="btn mag" type="button" id="applyCalcBtn">Przenieś do formularza</button>
+        </div>
+      </div>
+
+      <ul class="steps">
+        <li><strong>1. Kontakt i opis</strong> — podaj miejscowość, zakres prac i ewentualne numery zdjęć z galerii.</li>
+        <li><strong>2. Oględziny</strong> — sprawdzamy podłoże, metraż i warunki na miejscu.</li>
+        <li><strong>3. Realizacja</strong> — działamy solidnie i terminowo!</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="wycena">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="tag">Darmowa wycena!</span>
+        <h2>Wyślij zgłoszenie na wycenę</h2>
+        <p class="muted" id="hint"></p>
+
+        <form id="f">
+          <div class="fields">
+            <label>
+              Imię
+              <input type="text" name="n" placeholder="Np. Tomasz" required>
+            </label>
+            <label>
+              Miejscowość
+              <input type="text" name="m" placeholder="Np. Kraków / okolice" required>
+            </label>
+            <label>
+              Zakres prac
+              <select name="z">
+                <option value="Szpachlowanie i malowanie">Szpachlowanie i malowanie</option>
+                <option value="Malowanie agregatem">Malowanie agregatem</option>
+                <option value="Ścianka z płyt GK">Ścianka z płyt GK</option>
+                <option value="Zabudowa poddasza lub sufit podwieszany">Zabudowa poddasza lub sufit podwieszany</option>
+                <option value="Łazienka">Łazienka</option>
+                <option value="Panele i listwy">Panele i listwy</option>
+                <option value="Inne">Inne</option>
+              </select>
+            </label>
+            <label>
+              Szczegóły / metraż
+              <textarea name="o" rows="4" placeholder="Opisz krótko prace, metraż lub termin..."></textarea>
+            </label>
+          </div>
+          <div class="cta">
+            <button class="btn mag" type="submit">Wyślij zapytanie</button>
+            <a class="btn ghost" href="tel:+48507855354" data-call>Zadzwoń: 507 855 354</a>
+          </div>
+          <div class="res" id="res" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="areas spotlight-group">
+        <div class="spotlight-card gold-frame">
+          <span class="tag">Specjalizacje GATS</span>
+          <h3>Co wykonujemy</h3>
+          <ul class="promise">
+            <li>Łazienki od A do Z • płytki, gres, wielki format i szlif 45°</li>
+            <li>Zabudowy poddaszy, sufity podwieszane i ścianki działowe z płyt GK</li>
+            <li>Malowanie agregatem, szpachlowanie i gładzie</li>
+            <li>Panele podłogowe, listwy przypodłogowe, cegła, kamień i balkony</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="y">2026</span> GATS – Profesjonalne wykończenia wnętrz</span><span>Małopolska</span></div></footer>
-<div class="callbar"><a class="btn" data-call href="tel:+48507855354">Zadzwoń: 507 855 354</a></div>
-<div id="toast" role="status" aria-live="polite"></div>
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> GATS — Profesjonalne wykończenia wnętrz • Działamy solidnie i terminowo!</span>
+    <a href="tel:+48507855354" data-call>507 855 354</a>
+  </div>
+</footer>
 
-<script src="java.js" defer></script>
+<div class="callbar">
+  <a class="btn" href="tel:+48507855354" data-call>Zadzwoń: 507 855 354</a>
+  <a class="btn ghost" href="#wycena">Wycena</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbNumHeading">
+  <div class="lb-backdrop" data-close></div>
+  <div class="lb-panel">
+    <div class="lb-top">
+      <div>
+        <h3 id="lbNumHeading">Realizacja</h3>
+        <span id="lbCounter">1 / 26</span>
+      </div>
+      <div class="lb-actions">
+        <button class="btn ghost sm" type="button" id="lbFav">☆ Zaznacz</button>
+        <a class="btn sm" href="#wycena" id="lbQuote">Zapytaj o ten styl</a>
+        <button class="btn ghost sm" type="button" data-close aria-label="Zamknij">✕</button>
+      </div>
+    </div>
+    <div class="lb-media" id="lbMedia">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <div class="lb-bottom">
+      <span id="lbZoomHint">Kliknij zdjęcie, aby przybliżyć</span>
+      <div class="lb-nav">
+        <button class="btn ghost sm" type="button" id="lbPrev">← Poprzednie</button>
+        <button class="btn ghost sm" type="button" id="lbNext">Następne →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="java.js"></script>
 </body>
 </html>
