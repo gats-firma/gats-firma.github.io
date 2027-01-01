@@ -19,3 +19,8 @@ window.gatsPhotos=[
  [49,'Poziomowanie płytek w łazience',1],[55,'Płytki przy instalacji',1],[47,'Jasne płytki podłogowe',3],[20,'Montaż płytek podłogowych',3],
  [32,'Układanie płytek drewnopodobnych',3],[52,'Rozprowadzanie kleju pod płytki',3],[25,'Ściana szczytowa poddasza',4]
 ];
+
+// Pomocnicze funkcje ścieżek zgodne ze strukturą folderów:
+// miniatury/1.webp ... 67.webp oraz zdjecia/1.jpeg ... 67.jpeg
+window.gatsThumbPath = id => `miniatury/${id}.webp`;
+window.gatsPhotoPath = id => `zdjecia/${id}.jpeg`;
